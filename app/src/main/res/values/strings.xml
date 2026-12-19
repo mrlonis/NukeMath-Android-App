@@ -1,3 +1,96 @@
 <resources>
-    <string name="app_name">NukeMath</string>
+    <!--
+        Text copied verbatim from the iOS app (NukeMath-iOS-App). Keep the two in parity.
+        Strings marked "Android only" have no iOS equivalent.
+    -->
+    <string name="app_name">Nuke Math</string>
+
+    <!-- Main screen -->
+    <string name="box_says">Box says</string>
+    <string name="box_time">Box time</string>
+    <string name="about_conversions">About conversions</string>
+    <string name="set_wattage">Set wattage</string>
+    <string name="set_microwave_wattage">Set microwave wattage</string>
+    <!-- %1$s is a wattage in words, e.g. "950 watts". -->
+    <string name="microwave_wattage_description">Microwave wattage, %1$s</string>
+    <!-- A wattage as boxes print it, with no thousands separator: "950W", "1100W". -->
+    <string name="watts_short">%1$dW</string>
+    <!-- A wattage in words, e.g. "950 watts". Wattages are 500 to 1500, so the "one" form is never shown. -->
+    <plurals name="watts">
+        <item quantity="one">%d watt</item>
+        <item quantity="other">%d watts</item>
+    </plurals>
+    <string name="estimates_footnote">Times are estimates. Always make sure food is fully cooked.</string>
+    <!-- Android only: TalkBack reads this as "Double-tap to …". iOS hint: "Shows why times are converted and how to check food is cooked." -->
+    <string name="estimates_footnote_click_label">show why times are converted and how to check food is cooked</string>
+
+    <!-- Result card -->
+    <string name="cook_for">Cook for</string>
+    <!-- %1$s is a time in words, e.g. "4 minutes 38 seconds". -->
+    <string name="cook_for_description">Cook for %1$s</string>
+    <string name="set_wattage_to_convert">Set your microwave\'s wattage to convert</string>
+    <!-- %1$s is a time, e.g. "0:38" or "38 seconds". -->
+    <string name="longer_than_box">%1$s longer than the box</string>
+    <string name="shorter_than_box">%1$s shorter than the box</string>
+    <string name="same_as_box">Same as the box</string>
+    <plurals name="minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="one">%d second</item>
+        <item quantity="other">%d seconds</item>
+    </plurals>
+    <!-- e.g. "4 minutes 38 seconds", from the minutes and seconds plurals. -->
+    <string name="minutes_and_seconds">%1$s %2$s</string>
+
+    <!-- Box wattage chips -->
+    <string name="other_wattage_title">Other…</string>
+    <!-- The chosen Other wattage, e.g. "Other: 850W". -->
+    <string name="other_wattage_selected_title">Other: %1$dW</string>
+    <string name="other_wattage">Other wattage</string>
+    <!-- %1$s is a wattage in words, e.g. "850 watts". -->
+    <string name="other_wattage_selected_description">Other wattage, %1$s</string>
+
+    <!-- Box time keypad (Android only: the iOS app uses wheels) -->
+    <!-- After the minutes in "13m 05s". -->
+    <string name="keypad_minutes_unit">m</string>
+    <!-- After the seconds in "13m 05s". -->
+    <string name="keypad_seconds_unit">s</string>
+    <string name="keypad_clear">Clear</string>
+    <string name="keypad_delete">Delete</string>
+
+    <!-- Wattage sheets -->
+    <string name="save">Save</string>
+    <string name="settings">Settings</string>
+    <string name="your_microwave">Your microwave</string>
+    <string name="microwave_wattage_footer">Usually on a sticker inside the door or on the back.</string>
+    <string name="other_wattage_sheet_title">Other Wattage</string>
+    <string name="other_wattage_footer">Use the wattage printed on the box.</string>
+    <!-- Android only: the iOS stepper gets its button labels from the system. -->
+    <string name="decrease_wattage">Decrease wattage</string>
+    <string name="increase_wattage">Increase wattage</string>
+
+    <!-- Why Convert sheet -->
+    <string name="why_convert_title">Why Convert?</string>
+    <string name="done">Done</string>
+    <string name="why_convert_header">Why convert cook times?</string>
+    <string name="why_convert_body">Microwave instructions are written for a specific wattage. If your microwave is less powerful than the one the box was tested with, the same time can leave food underheated in the middle, and that\'s where bacteria can survive. Nuke Math adjusts the time so your microwave delivers about the same amount of heat the box expects.</string>
+    <string name="heat_unevenly_header">Microwaves heat unevenly</string>
+    <string name="heat_unevenly_body">Microwaves leave cold spots, especially in thick or frozen foods. Follow the box\'s directions to stir, rotate, or flip partway through, and let food stand for the time listed. Standing time is part of the cooking.</string>
+    <string name="check_temperature_header">Check the temperature</string>
+    <string name="check_temperature_body">The only way to know food is safe is to check it. Make sure food reaches the internal temperature listed on the package. For leftovers and reheated foods, that\'s 165°F (74°C). A food thermometer takes out the guesswork.</string>
+    <string name="good_to_know_header">Good to know</string>
+    <!-- Each tip is a bold lead-in followed by the rest of the tip. -->
+    <string name="tip_estimates_lead">Times are estimates.</string>
+    <string name="tip_estimates_body">Nuke Math uses a simple ratio between wattages. Real results vary by microwave, food, and container.</string>
+    <string name="tip_big_jumps_lead">Big jumps are less accurate.</string>
+    <string name="tip_big_jumps_body">Converting between very different wattages (like 1200W to 700W) is less reliable. Check food early and add time in short bursts.</string>
+    <string name="tip_aging_lead">Microwaves lose power with age.</string>
+    <string name="tip_aging_body">Older microwaves can put out less power than their label says. If food often comes out underdone, try setting your microwave\'s wattage a little lower in Settings.</string>
+    <string name="tip_starting_temperature_lead">Starting temperature matters.</string>
+    <string name="tip_starting_temperature_body">Frozen, refrigerated, and room-temperature foods heat differently. Use the box time that matches how your food starts.</string>
+    <string name="tip_follow_package_lead">Follow the package.</string>
+    <string name="tip_follow_package_body">Nuke Math only adjusts the time. Always follow the package instructions and make sure food is cooked thoroughly to the internal temperature listed before eating.</string>
+    <string name="disclaimer">Nuke Math is a convenience tool and does not guarantee food safety.</string>
 </resources>
