@@ -30,3 +30,11 @@ updates:
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]
+      # Compose BOM 2026.11.01 and later bring Compose 1.13, which needs compileSdk 37.1, and
+      # app/build.gradle.kts compiles against 37.0. Remove this rule when compileSdk moves to 37.1.
+      - dependency-name: "androidx.compose:compose-bom"
+        versions: [">= 2026.11.01"]
+      # Each AGP minor release needs an Android Studio release that supports it, which CI can't check.
+      # Patch releases still come through.
+      - dependency-name: "com.android.application"
+        update-types: ["version-update:semver-minor"]
